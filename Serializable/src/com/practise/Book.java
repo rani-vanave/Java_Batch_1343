@@ -12,6 +12,9 @@ public class Book {
 		this.authorName = authorName;
 		this.available = available;
 	}
+	public Book(int i, String string, String string2) {
+		// TODO Auto-generated constructor stub
+	}
 	void issueBook() {
 		if(available) {
 			available=false;
