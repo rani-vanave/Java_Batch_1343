@@ -10,7 +10,7 @@ public class Demo {
 		list.add(10);
 		list.add(70);
 		list.add(89);
-		
+		list.add(67);
 		System.out.println(list);
 		
 	}
